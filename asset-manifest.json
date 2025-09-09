@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Job-Application-Tracker/static/css/main.e35b4090.css",
+    "main.js": "/Job-Application-Tracker/static/js/main.bfd07a0e.js",
+    "static/js/453.96453769.chunk.js": "/Job-Application-Tracker/static/js/453.96453769.chunk.js",
+    "index.html": "/Job-Application-Tracker/index.html",
+    "main.e35b4090.css.map": "/Job-Application-Tracker/static/css/main.e35b4090.css.map",
+    "main.bfd07a0e.js.map": "/Job-Application-Tracker/static/js/main.bfd07a0e.js.map",
+    "453.96453769.chunk.js.map": "/Job-Application-Tracker/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e35b4090.css",
+    "static/js/main.bfd07a0e.js"
+  ]
+}
